@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "SuperTürk Film 1",
+    "url": "http://75.119.144.48/SUPERTurk_Film1_CH/index.m3u8"
+  },
+  {
+    "id": 2,
+    "name": "SuperTürk Film 2",
+    "url": "http://75.119.144.48/SUPERTurk_Film_2_CH/index.m3u8"
+  },
+  {
+    "id": 3,
+    "name": "SuperTürk Gold 1",
+    "url": "http://75.119.144.48/SUPERTurk_Gold_1_Ch/index.m3u8"
+  },
+  {
+    "id": 4,
+    "name": "SuperTürk Gold 2",
+    "url": "http://75.119.144.48/SUPERTurk_Gold_2_ch/tracks-v1a1/mono.m3u8"
+  },
+  {
+    "id": 5,
+    "name": "SuperTürk Vizyon TV",
+    "url": "http://75.119.144.48/SUPERTURK_vizyonTV_CH/index.m3u8"
+  },
+  {
+    "id": 6,
+    "name": "SuperTürk TV Stream",
+    "url": "http://75.119.144.48/SUPERTURK_TV_STREAM/index.m3u8"
+  },
+  {
+    "id": 7,
+    "name": "Kuzey MAX TV",
+    "url": "http://75.119.144.48/KuzeyMAXTV_elitvipCH_Stream/index.m3u8"
+  }
+]
